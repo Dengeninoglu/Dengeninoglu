@@ -13,8 +13,6 @@ Data Science student (Eduvos, South Africa). I have 5+ years of experience in mi
 | Project | What it is | Stack |
 |---|---|---|
 | [Telescope to the Past](https://github.com/Dengeninoglu/earth-history-sim) · [live demo](https://dengeninoglu.github.io/earth-history-sim/) | Interactive, scroll-driven simulation of Earth's 4.6-billion-year history | JavaScript, Three.js, WebGL, Web Audio |
-| _Fleet monitoring demo (coming soon)_ | Anonymised demo of the daily device-status pipeline: merge, reconcile, report | Python, pandas, Streamlit, SQLite |
-| _Power BI dashboard (coming soon)_ | Dashboard on a public dataset | Power BI, SQL |
 
 ## Skills
 **Data:** Python (pandas), SQL, Excel, data cleaning & reconciliation, ETL, reporting, Streamlit
