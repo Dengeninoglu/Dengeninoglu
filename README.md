@@ -3,7 +3,7 @@
 Data Science student (Eduvos, South Africa). I have 5+ years of experience in mining technology, and these days I build
 **data pipelines, automations and AI tools** that replace manual work.
 
-- 🛰️ At Minetec I built a self-hosted platform that monitors **~630 telemetry devices** and **940 SIM cards** every day. It
+- 🛰️  I built a self-hosted platform that monitors **~630 telemetry devices** and **940 SIM cards** every day. It
   saves my team about **20 hours of manual work per week**.
 - 🤖 I build with LLMs every day (Claude API, local models with Ollama, Claude Code) and care about using them safely:
   human approval for risky steps, prompt-injection awareness, keeping data on-prem.
